@@ -1,0 +1,7 @@
+/simpleos.img
+/KERNEL.BIN
+/boot.bin
+/boot.lst
+/kernel.lst
+.DS_Store
+._*
